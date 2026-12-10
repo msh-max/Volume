@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T17:23:26.844Z",
+  "updatedAt": "2026-12-10T17:23:39.834Z",
   "settings": {
     "weekStart": 0
   },
@@ -152,7 +152,8 @@
     },
     "2026-12-10": {
       "workout": 1,
-      "work": 2
+      "work": 2,
+      "social": 1
     }
   }
 }
