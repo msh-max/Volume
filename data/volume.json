@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T01:06:18.112Z",
+  "updatedAt": "2026-12-14T15:15:51.458Z",
   "settings": {
     "weekStart": 0
   },
@@ -22,6 +22,12 @@
       "name": "Social",
       "icon": "🤝",
       "color": 3
+    },
+    {
+      "id": "ankle-rehab",
+      "name": "Ankle Rehab",
+      "icon": "🏃",
+      "color": 4
     }
   ],
   "log": {
