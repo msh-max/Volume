@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:49:48.264Z",
+  "updatedAt": "2026-12-29T05:04:51.968Z",
   "settings": {
     "weekStart": 0
   },
@@ -220,6 +220,9 @@
     "2026-12-27": {
       "ankle-rehab": 1,
       "workout": 1
+    },
+    "2026-12-28": {
+      "ankle-rehab": 1
     }
   }
 }
